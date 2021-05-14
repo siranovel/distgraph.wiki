@@ -3,7 +3,7 @@ betagraph
 ベータ分布グラフを表示する
 
 * 使い方  
-$ betagraph [JFreeChartModulePath] <alpha> <beta>
+$ betagraph [JFreeChartModulePath] [alpha] [beta]
 
 * 出力サンプル  
 
