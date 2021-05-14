@@ -11,7 +11,7 @@ $ ./betagraph ../lib 	1.05 1.05
 ![betagraph](https://github.com/siranovel/distgraph/blob/main/images/betaGraph.jpg)
 
 * クラス図  
-![betagraph](https://github.com/siranovel/distgraph/blob/master/images/pkgBetaGraph.jpg)
+![betagraph](https://github.com/siranovel/distgraph/blob/main/images/pkgBetaGraph.jpg)
 
 * シーケンス図  
-![betagraph](https://github.com/siranovel/distgraph/blob/master/images/sdBetaGraph.jpg)
+![betagraph](https://github.com/siranovel/distgraph/blob/main/images/sdBetaGraph.jpg)
