@@ -5,7 +5,7 @@ distgraph
   - [ベータ分布](betagraph)
   - [２項分布](bingraph)
   - [コーシー分布](cauchygraph)
-  - 階２乗分布
+  - [階２乗分布](chi2graph)
   - 定実分布
   - 指数分布
   - F分布
