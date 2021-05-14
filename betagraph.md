@@ -8,7 +8,7 @@ $ betagraph [JFreeChartModulePath] <alpha> <beta>
 * 出力サンプル  
 
 $ ./betagraph ../lib 	1.05 1.05  
-![betagraph](https://github.com/siranovel/distgraph/blob/master/images/betaGraph.jpg)
+![betagraph](https://github.com/siranovel/distgraph/blob/main/images/betaGraph.jpg)
 
 * クラス図  
 ![betagraph](https://github.com/siranovel/distgraph/blob/master/images/pkgBetaGraph.jpg)
