@@ -7,7 +7,7 @@ $ gugraph [JFreeChartModulePath] [mu] [beta]
 
 * 出力サンプル  
 
-$ ./gugraph ../lib 	10 5  
+$ ./gugraph ../lib 	11 15  
 ![gugraph](https://github.com/siranovel/distgraph/blob/main/images/guGraph.jpg)
 
 * クラス図  
