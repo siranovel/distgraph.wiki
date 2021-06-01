@@ -2,7 +2,7 @@ chi2graph
 =========
 階２乗分布グラフを表示する
 
-$ chi2graph [JFreeChartModulePath] <df>
+$ chi2graph [JFreeChartModulePath] [df]
 
 * 出力サンプル  
 
