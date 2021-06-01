@@ -6,12 +6,12 @@ distgraph
   - [２項分布](bingraph)
   - [コーシー分布](cauchygraph)
   - [階２乗分布](chi2graph)
-  - 定実分布
-  - 指数分布
-  - F分布
-  - ガンマ分布
-  - 幾何分布
-  - ガンベル分布
+  - [定実分布](constrgraph)
+  - [指数分布](expgraph)
+  - [F分布](fgraph)
+  - [ガンマ分布](gagraph)
+  - [幾何分布](gegraph)
+  - [ガンベル分布](gugraph)
   - 超幾何分布
   - コルモゴロフ=スミルノフ分布
   - ラプラス分布
