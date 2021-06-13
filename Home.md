@@ -23,9 +23,9 @@ distgraph
   - [パレード分布](pargraph)
   - [パスカル分布](pasgraph)
   - [ポワソン分布](pograph)
-  - T分布
-  - トライアングル分布
-  - 一様(整数)分布
-  - 一様(実数)分布
-  - ワイブル分布
-  - ジーフ分布
+  - [T分布](tgraph)
+  - [トライアングル分布](tglgraph)
+  - [一様(整数)分布](uniigraph)
+  - [一様(実数)分布](unirgraph)
+  - [ワイブル分布](wblgraph)
+  - [ジーフ分布](zipfgraph)
